@@ -4,6 +4,8 @@ As with many debug tools, it expected to incur a large performance penalty while
 
 ## profiling
 
+![](http://i64.tinypic.com/vpf2v8.jpg)
+
 [what-studio/profiling](https://github.com/what-studio/profiling) can be used as a remote profiler for python-prompt-toolkit and related projects.
 
 `pip install profiling`
